@@ -1,0 +1,21 @@
+{
+    "C_Cpp.default.compileCommands": [
+        
+        
+    ],
+   
+    "dart.flutterSdkPath": "/home/jan/Flutter_SDK/flutter",
+    "nrf-connect.enableTelemetry": false,
+    
+    
+    "extensions.experimental.affinity": {
+        "asvetliakov.vscode-neovim": 1
+    },
+
+    "vscode-neovim.neovimExecutablePaths.linux": "/usr/bin/nvim",
+    "editor.lineNumbers": "relative",
+    "editor.renderLineHighlight": "line",
+
+
+     
+}
