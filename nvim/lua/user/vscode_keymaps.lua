@@ -6,11 +6,15 @@ keymap("n", "<Space>", "", opts)
 vim.g.mapleader = " "
 vim.g.maplocalleader = " "
 
+-- Use system clipboard for all yanks, deletes, and pastes
+vim.opt.clipboard = "unnamedplus"
+
+--[[ 
 -- yank to system clipboard
 keymap({"n", "v"}, "y", '"+y', opts)
 
 -- paste from system clipboard
-keymap({"n", "v"}, "p", '"+p', opts)
+keymap({"n", "v"}, "p", '"+p', opts) ]]
 
 -- better indent handling
 keymap("v", "<", "<gv", opts)
@@ -19,6 +23,7 @@ keymap("v", ">", ">gv", opts)
 -- move text up and down
 keymap("v", "J", ":m .+1<CR>==", opts)
 keymap("v", "K", ":m .-2<CR>==", opts)
+
 
 
 
